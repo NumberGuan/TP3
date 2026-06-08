@@ -1,0 +1,13 @@
+/* App-level overrides (most styling lives in riso.css, scoped under [data-theme="riso"]) */
+
+html[data-theme="riso"] {
+  min-height: 100%;
+}
+
+/* The Rizo maqueta is opinionated; tighten a few defaults for the tracker */
+html[data-theme="riso"] .masthead {
+  padding-block: var(--space-lg) var(--space-md);
+}
+html[data-theme="riso"] .catalogue__more {
+  font-style: normal;
+}

@@ -1,0 +1,62 @@
+{
+  "gastos": [
+    {
+      "id": "1",
+      "descripcion": "Almuerzo",
+      "monto": 1500,
+      "categoria": "comida",
+      "fecha": "2024-11-01"
+    },
+    {
+      "descripcion": "Colectivo",
+      "monto": 800,
+      "categoria": "transporte",
+      "fecha": "2024-11-02",
+      "id": "2"
+    },
+    {
+      "descripcion": "GTA 5",
+      "monto": 23000,
+      "categoria": "ocio",
+      "fecha": "2026-06-07",
+      "id": "rQ3z4N1QOy8"
+    },
+    {
+      "descripcion": "Clonazepam",
+      "monto": 42000,
+      "categoria": "salud",
+      "fecha": "2026-06-07",
+      "id": "IZvDo3aMhwo"
+    },
+    {
+      "descripcion": "Juego de steam",
+      "monto": 2000,
+      "categoria": "comida",
+      "fecha": "2026-05-07",
+      "id": "RRKWdI1ZFYc"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "comida"
+    },
+    {
+      "id": "2",
+      "nombre": "transporte"
+    },
+    {
+      "id": "3",
+      "nombre": "ocio"
+    },
+    {
+      "id": "4",
+      "nombre": "salud"
+    },
+    {
+      "id": "5",
+      "nombre": "otro"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
