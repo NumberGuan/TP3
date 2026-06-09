@@ -92,27 +92,7 @@ Alternativa: `npm run build` para producción.
 
 ### Opcionales (todos implementados)
 
-- ✅ Editar (PUT) — `GastoForm` detecta `editing` y llama `editGasto`
-- ✅ Ordenar por fecha o monto — `SortControl` (4 direcciones)
-- ✅ Total filtrado — `SummaryStats` recibe `filtered` y muestra "filtrado"
-- ✅ Mensaje de carga — `LoadingSkeleton` con 6 placeholders shimmer
-- ✅ Manejo de errores de red — `ErrorAlert` con botón Reintentar
-- ⏭️ Refactor `categoriaId` — **no implementado** (la consigna base usa string `categoria`; el refactor cambiaría el shape de `db.json`)
-- ✅ CSS visual — Riso-01 completo
-
 ---
 
-## Decisiones de diseño
 
-- **Edición inline**: el form se vuelve "Editar gasto" cuando se hace click en Editar; misma `GastoForm` sirve para alta y edición.
-- **Sort via dropdown** (no en headers): preserva el grid de cards Rizo, no fuerza un layout de tabla.
-- **Derivar en render, no en `useEffect`**: `total`, `gastoMasAlto`, `gastosFiltrados`, `counts` son todos `useMemo` derivados — sin estado duplicado, sin race conditions.
-- **Print por categoría**: cada `.gasto-card` usa un `.print--*` distinto (cyan rings, stacked bars, panel grid, etc.) según `categoria`, manteniendo el lenguaje de "cada tarjeta es un print riso distinto" del Rizo original.
-- **Resumen invertido**: `SummaryStats` usa `.band--invert` (fondo ink oscuro) para romper el ritmo de papel y darle peso a los números.
-
----
-
-## Créditos
-
-Diseño visual: [Hallmark / Riso-01](https://github.com/nutlope/hallmark) — plantilla de portadas y maquetas editoriales en CSS puro, estética risograph.
 Práctica académica: UTN FR Trenque Lauquen, *Desarrollo de Aplicaciones Web Full Stack*.
